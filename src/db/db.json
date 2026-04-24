@@ -1,0 +1,74 @@
+{
+    "categoryList": [
+        {
+            "id": "20",
+            "categoryName": "Deal of the Day",
+            "categoryImageSlug": [
+                "https://mb-meds-assets.medibuddy.in/medicineImages/today_s_exclusive_deals.webp"
+            ],
+            "categoryId": 20,
+            "drugname": "JUMPER PULSE OXYMETERS"
+        },
+        {
+            "id": "19",
+            "categoryName": "Deal of the  Month",
+            "categoryImageSlug": [
+                "https://mb-meds-assets.medibuddy.in/medicineImages/today_s_exclusive_deals.webp"
+            ],
+            "categoryId": 19,
+            "drugname": "JUMPER PULSE OXYMETERS"
+        },
+        {
+            "id": "2",
+            "categoryName": "Sexual Wellness",
+            "categoryImageSlug": [
+                "https://mb-meds-assets.medibuddy.in/medicineImages/sexual_wellness.webp"
+            ],
+            "categoryId": 2,
+            "drugname": "LIVEASY Electric Heating Belt Regular"
+        }
+    ],
+    "listByCategory": [
+        {
+            "categoryId": 20,
+            "categoryName": "Deal of the Month",
+            "categoryList": [
+                {
+                    "drugname": "LIVEASY ALOE VERA REFRESHING AND CLEANSING FACE WIPE 72'S",
+                    "productImageSlug": [
+                        "https://cdn.shopify.com/s/files/1/0390/2985/products/Moodshot_1_c540ef74-cd43-4700-a453-bd97cbc700ec_grande.jpg?v=1645524344"
+                    ]
+                },
+                {
+                    "drugname": "LIVEASY ALOE VERA REFRESHING AND CLEANSING FACE WIPE 72'S",
+                    "productImageSlug": [
+                        "https://meds-otcstore-assets.medibuddy.in/OTC_New/1000055120.jpg"
+                    ]
+                }
+            ],
+            "success": true,
+            "id": "mnaTujxiCWE"
+        },
+        {
+            "categoryId": 19,
+            "categoryName": "Deal of the Day",
+            "categoryList": [
+                {
+                    "drugname": "Revital H  Bones, and Enhances Energy Level",
+                    "productImageSlug": [
+                        "https://meds-otcstore-assets.medibuddy.in/OTC_New/1000055068.jpg"
+                    ]
+                },
+                {
+                    "drugname": "Mankind's Health Ok Multi Vitamin, Multimineral 30 Tablets",
+                    "productImageSlug": [
+                        "https://meds-otcstore-assets.medibuddy.in/OTC_New/1000055152.jpg"
+                    ]
+                }
+            ],
+            "success": true,
+            "id": "9ymVd0BzCSY"
+        }
+    ],
+    "$schema": "./node_modules/json-server/schema.json"
+}
